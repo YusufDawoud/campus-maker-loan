@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 
 const String baseUrl = String.fromEnvironment(
   'API_BASE_URL',
-  defaultValue: 'http://10.0.2.2:3000/api',
+  defaultValue: 'https://campus-maker-loan-api.onrender.com/api',
 );
 const bool isDemoMode = bool.fromEnvironment('DEMO_MODE');
 const bool isLocalMode = bool.fromEnvironment('LOCAL_MODE');

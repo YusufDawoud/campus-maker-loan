@@ -1,5 +1,19 @@
 # Verification
 
+## Online deployment update
+
+The project has been uploaded to GitHub and deployed to Render at
+https://campus-maker-loan-api.onrender.com/api. The health endpoint reports the
+database connected. Four sample accounts, four equipment items and four lab bays
+were verified directly in Atlas. Borrower, attendant and admin sign-ins and session
+restoration through `/me` passed against the live API, with all test sessions logged
+out afterward. Borrower availability, attendant inventory and the admin directory
+each returned four equipment items. Flutter now defaults to this URL and passes
+static analysis. No physical phone was connected for UI or notification testing.
+
+The original pre-deployment verification record below is retained for context;
+GitHub upload, hosting and database seeding are now complete.
+
 Checked on December 28, 2026.
 
 ## Passed

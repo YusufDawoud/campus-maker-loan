@@ -122,7 +122,10 @@ you already have a compatible mongod executable.
 
 ## Online deployment
 
-The repository and hosting accounts are not set up yet; no live API URL exists.
+The source is hosted at https://github.com/YusufDawoud/campus-maker-loan.
+The deployed API is https://campus-maker-loan-api.onrender.com/api.
+Its health check and all three sample-role sign-ins have been verified. Flutter
+uses this API by default; `API_BASE_URL` can still override it for development.
 
 1. Create a GitHub repository and upload this source, excluding `.env`, generated
    files and dependency folders according to `.gitignore`.
