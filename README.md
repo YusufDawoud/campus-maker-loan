@@ -17,6 +17,21 @@ loan conflict middleware, and small scheduling/email/CAPTCHA services. Categorie
 and lab names are editable strings; availability windows are embedded in equipment.
 There are no microservices or background queue requirements.
 
+## Run the submitted app in Chrome
+
+The backend and Atlas database are already online. From the `frontend` directory:
+
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+Sign in as `student@example.edu`, `attendant@example.edu`, or `admin@example.edu`
+using the corresponding seed password supplied privately by the project owner.
+Complete the CAPTCHA on the login screen. No backend startup or database seeding
+is needed to use this deployed instance. Chrome does not deliver mobile reminders.
+See `VERIFICATION.md` for completed checks and the remaining mobile verification.
+
 ## MongoDB collections and schemas
 
 | Collection | Main fields |

@@ -11,10 +11,11 @@ out afterward. Borrower availability, attendant inventory and the admin director
 each returned four equipment items. Flutter now defaults to this URL and passes
 static analysis. No physical phone was connected for UI or notification testing.
 
-The original pre-deployment verification record below is retained for context;
-GitHub upload, hosting and database seeding are now complete.
+GitHub upload, hosting and database seeding are complete. Student sign-in was also
+confirmed by the user in the Chrome app. Physical-phone setup was deferred.
 
-Checked on December 28, 2026.
+Automated checks were originally run on December 28, 2026; the deployment update
+above records the subsequent live API checks.
 
 ## Passed
 
@@ -39,10 +40,8 @@ The official MongoDB test executable is cached locally under the ignored
 `backend/.test-mongodb/` directory. The test runner automatically uses it on this
 computer. A fresh checkout downloads the test binary or uses `MONGOMS_SYSTEM_BINARY`.
 
-## Still required
+## Remaining verification
 
-- Create/connect GitHub and hosting accounts; configure Atlas and private email
-  settings; publish the API. No deployed URL or GitHub repository was created.
 - Send a real verification email with the selected provider.
 - Finish the Android build after Gradle dependencies download. The online build
   stalled; an offline diagnostic confirmed missing AGP 9.1.0, Kotlin plugin 2.4.0,
@@ -52,4 +51,4 @@ computer. A fresh checkout downloads the test binary or uses `MONGOMS_SYSTEM_BIN
 - For attendants, open/refresh loans after remote bookings to schedule local alerts.
 
 Use the main README for setup, commands, routes, schemas and the demonstration
-checklist. The project is prepared for online deployment; it is not deployed yet.
+checklist. The backend is deployed and connected to MongoDB Atlas.
